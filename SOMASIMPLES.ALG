@@ -1,4 +1,6 @@
 Algoritmo "SomaSimples"
+// Disciplina   : [Linguagem e Lógica de Programação] 
+// Aluno: Luiz Eduardo 
 
 Var
    num_um, Num_dois, num_tres,soma: inteiro
